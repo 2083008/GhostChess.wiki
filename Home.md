@@ -1,13 +1,14 @@
 ## GhostChess Wiki
 
+Check this project out on [HACKADAY](https://hackaday.com/2018/04/19/play-chess-against-a-ghost/).
 This section will document how the various aspects of software and hardware come together to create a board where players can physically play chess against a chess engine.
 
-This project was originally designed and documented to run on a RasPi3.
+This project was originally designed and documented to run on a RasPi3. Find details of assembly on the README.
 
 # Hardware
 
 Required -> xy plotter
-TODO parts list and assembly instructions
+
 
 
 # Software
